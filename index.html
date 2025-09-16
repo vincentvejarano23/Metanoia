@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disciplina Diaria</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+      }
+    </script>
+    <style>
+      :root {
+        /* Light Theme */
+        --bg-primary: #F4F4F5; /* zinc-100 */
+        --bg-secondary: #FFFFFF;
+        --bg-tertiary: #E4E4E7; /* zinc-200 */
+        --border-color: #D4D4D8; /* zinc-300 */
+        --text-primary: #18181B; /* zinc-900 */
+        --text-secondary: #71717A; /* zinc-500 */
+        --accent-primary: #2563EB; /* blue-600 */
+        --accent-primary-hover: #3B82F6; /* blue-500 */
+        --font-display: 'Inter', sans-serif;
+        --font-body: 'Inter', sans-serif;
+      }
+
+      .dark {
+        /* Dark Theme Overrides */
+        --bg-primary: #000000;
+        --bg-secondary: #18181B; /* zinc-900 */
+        --bg-tertiary: #27272A; /* zinc-800 */
+        --border-color: #27272A; /* zinc-800 */
+        --text-primary: #E0E0E0;
+        --text-secondary: #a0a0a0;
+        --accent-primary: #c89b3c; /* Bronze/Gold */
+        --accent-primary-hover: #e6b34a;
+      }
+
+      body {
+        font-family: var(--font-body);
+        background-color: var(--bg-primary);
+        color: var(--text-primary);
+        transition: background-color 0.3s ease, color 0.3s ease;
+      }
+      
+      .dark body {
+         background-image:
+          radial-gradient(at 10% 10%, hsla(0,0%,100%,.03) 0, transparent 40%),
+          radial-gradient(at 80% 20%, hsla(0,0%,100%,.03) 0, transparent 40%),
+          radial-gradient(at 20% 90%, hsla(0,0%,100%,.02) 0, transparent 30%);
+      }
+
+      .font-display {
+        font-family: var(--font-display);
+        font-weight: 900;
+      }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.1.1/",
+    "react/": "https://aistudiocdn.com/react@^19.1.1/",
+    "react": "https://aistudiocdn.com/react@^19.1.1",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.17.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="bg-zinc-100 dark:bg-black text-zinc-900 dark:text-primary">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
